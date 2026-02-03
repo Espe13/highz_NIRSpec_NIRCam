@@ -1,0 +1,33 @@
+Loading rhel7/default-peta4
+  Loading requirement: slurm turbovnc/2.0.1 vgl/3.1/64 singularity/current
+    rhel7/global intel/compilers/2017.4 intel/mkl/2017.4 intel/impi/2017.4/intel
+    intel/libs/idb/2017.4 intel/libs/tbb/2017.4 intel/libs/ipp/2017.4
+    intel/libs/daal/2017.4 intel/bundles/complib/2017.4 cmake/latest
+usage: fiducial_model_naut.py [-h] [--verbose VERBOSE] [--debug]
+                              [--outfile OUTFILE] [--output_pickle]
+                              [--zcontinuous ZCONTINUOUS] [--optimize]
+                              [--min_method MIN_METHOD] [--min_opts MIN_OPTS]
+                              [--nmin NMIN] [--emcee] [--nwalkers NWALKERS]
+                              [--niter NITER] [--nburn [NBURN ...]]
+                              [--save_interval INTERVAL]
+                              [--restart_from RESTART_FROM]
+                              [--ensemble_dispersion INITIAL_DISP]
+                              [--nested_sampler {,dynesty,nautilus,ultranest}]
+                              [--nested_nlive NESTED_NLIVE]
+                              [--nested_target_n_effective NESTED_TARGET_N_EFFECTIVE]
+                              [--nested_dlogz NESTED_DLOGZ]
+                              [--nested_bound {single,multi,balls,cubes}]
+                              [--nested_sample {auto,unif,rwalk,slice,hslice}]
+                              [--nested_walks NESTED_WALKS]
+                              [--nested_bootstrap NESTED_BOOTSTRAP]
+                              [--path_output PATH_OUTPUT]
+                              [--sfh_template SFH_TEMPLATE] [--add_neb]
+                              [--add_frac_obrun] [--add_IGM_model]
+                              [--add_eline_scaling]
+                              [--NIRCam_DR5_ID NIRCAM_DR5_ID]
+                              [--nbins_sfh NBINS_SFH]
+                              [--student_t_width STUDENT_T_WIDTH]
+                              [--err_floor ERR_FLOOR]
+                              [--err_floor_el ERR_FLOOR_EL] [--fix_redshift]
+                              [--delete_checkpoints]
+fiducial_model_naut.py: error: argument --NIRCam_DR5_ID: invalid int value: ''

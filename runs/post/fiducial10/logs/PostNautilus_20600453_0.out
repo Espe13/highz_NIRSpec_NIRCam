@@ -1,0 +1,6 @@
+ArrayTaskID: 0  -> NIRCam_DR5_ID: 135398
+JobID: 20600488  Time: Thu Jan 15 12:19:34 GMT 2026  Host: cpu-q-74  PWD: /home/aas208/highz_NIRSpec_NIRCam/runs/post/fiducial10
+Looking for files matching pattern: /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done/135398_*.h5
+No matching files found! Checking if directory exists...
+Does /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done exist? True
+Files in directory: ['106805_NIRCam_DR5.h5', '201710_NIRCam_DR5.h5', '1037715_NIRCam_DR5.h5', '126289_NIRCam_DR5.h5', '138933_NIRCam_DR5.h5', '44500_NIRCam_DR5.h5', '48636_NIRCam_DR5.h5', '1132524_NIRCam_DR5.h5', '1016130_NIRCam_DR5.h5', '1000033_NIRCam_DR5.h5', '184666_NIRCam_DR5.h5']

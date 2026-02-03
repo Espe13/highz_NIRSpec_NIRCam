@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+conda-env/
+
+# Data / binary outputs
+*.pkl
+*.pickle
+*.pdf
+*.h5
+*.hdf5
+
+# Prospector / outputs (adjust if needed)
+*/outputs/
+*/chains/
+*/figures/

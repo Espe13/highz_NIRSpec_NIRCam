@@ -1,0 +1,40 @@
+ArrayTaskID: 2  -> NIRCam_DR5_ID: 126289
+JobID: 20600490  Time: Thu Jan 15 12:19:34 GMT 2026  Host: cpu-q-552  PWD: /home/aas208/highz_NIRSpec_NIRCam/runs/post/fiducial10
+Looking for files matching pattern: /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done/126289_*.h5
+
+Looking at NIRCam_DR5_ID 126289, file /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done/126289_NIRCam_DR5.h5
+in the output directory /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10
+with name 126289_NIRCam_DR5.
+
+Checking if /home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/fiducial_model_naut.py exists: True
+loaded build_model function.
+loaded build_sps function.
+loaded build_obs function.
+loaded get_redshift function.
+('logzsol', 'dust2', 'logmass', 'logsfr_ratios', 'dust_index', 'dust1_fraction', 'gas_logz', 'gas_logu', 'linespec_scaling')
+CHAIN SHAPE::: (928522,)
+Setting redshift to: 2.4761186165352043
+The model was None, we have to build one.
+REDSHIFT FIXED TO: 2.4761186165352043
+Here the res thetas: ['logzsol', 'dust2', 'logmass', 'logsfr_ratios1', 'logsfr_ratios2', 'logsfr_ratios3', 'logsfr_ratios4', 'logsfr_ratios5', 'logsfr_ratios6', 'logsfr_ratios7', 'dust_index', 'dust1_fraction', 'gas_logz', 'gas_logu', 'linespec_scaling'] length  15
+Here the model parameters 15
+Index of maximum log probability: 902450
+Parameter names: ['logzsol', 'dust2', 'logmass', 'logsfr_ratios1', 'logsfr_ratios2', 'logsfr_ratios3', 'logsfr_ratios4', 'logsfr_ratios5', 'logsfr_ratios6', 'logsfr_ratios7', 'dust_index', 'dust1_fraction', 'gas_logz', 'gas_logu', 'linespec_scaling']
+Done reading /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done/126289_NIRCam_DR5.h5.
+Pickle file /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/res/126289_NIRCam_DR5.pkl loaded successfully.
+
+trace shape (1, 1000, 15)
+samples shape (1000, 15)
+samples [[-1.52127249  0.75653437  8.34016631 ... -0.80252266 -1.43802486
+   0.72037054]
+ [-1.34015238  0.64567947  8.20141412 ... -0.80649491 -1.1855502
+   0.81749627]
+ [-1.61917764  0.8969784   8.37066977 ... -0.39978642 -1.88571451
+   0.61069781]
+ ...
+ [-1.47095192  0.83763613  8.29290389 ... -0.57652128 -1.44315797
+   0.65317113]
+ [-1.45595649  0.68010546  8.25980264 ... -0.68607818 -1.48787856
+   0.79179715]
+ [-1.61488281  0.68643488  8.24807442 ... -0.77976791 -1.13369105
+   0.65199405]]

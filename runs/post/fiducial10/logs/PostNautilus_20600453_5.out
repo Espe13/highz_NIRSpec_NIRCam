@@ -1,0 +1,45 @@
+ArrayTaskID: 5  -> NIRCam_DR5_ID: 106805
+JobID: 20600493  Time: Thu Jan 15 12:19:34 GMT 2026  Host: cpu-q-6  PWD: /home/aas208/highz_NIRSpec_NIRCam/runs/post/fiducial10
+Looking for files matching pattern: /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done/106805_*.h5
+
+Looking at NIRCam_DR5_ID 106805, file /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done/106805_NIRCam_DR5.h5
+in the output directory /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10
+with name 106805_NIRCam_DR5.
+
+Checking if /home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/fiducial_model_naut.py exists: True
+loaded build_model function.
+loaded build_sps function.
+loaded build_obs function.
+loaded get_redshift function.
+('logzsol', 'dust2', 'logmass', 'logsfr_ratios', 'dust_index', 'dust1_fraction', 'gas_logz', 'gas_logu', 'linespec_scaling')
+CHAIN SHAPE::: (1825400,)
+Setting redshift to: 2.6757038479401034
+The model was None, we have to build one.
+REDSHIFT FIXED TO: 2.6757038479401034
+Here the res thetas: ['logzsol', 'dust2', 'logmass', 'logsfr_ratios1', 'logsfr_ratios2', 'logsfr_ratios3', 'logsfr_ratios4', 'logsfr_ratios5', 'logsfr_ratios6', 'logsfr_ratios7', 'dust_index', 'dust1_fraction', 'gas_logz', 'gas_logu', 'linespec_scaling'] length  15
+Here the model parameters 15
+Index of maximum log probability: 1824728
+Parameter names: ['logzsol', 'dust2', 'logmass', 'logsfr_ratios1', 'logsfr_ratios2', 'logsfr_ratios3', 'logsfr_ratios4', 'logsfr_ratios5', 'logsfr_ratios6', 'logsfr_ratios7', 'dust_index', 'dust1_fraction', 'gas_logz', 'gas_logu', 'linespec_scaling']
+Done reading /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done/106805_NIRCam_DR5.h5.
+
+No pickle file found at /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/res/106805_NIRCam_DR5.pkl. Continuing with output build.
+
+Evidence: 467.17431677155156
+<class 'list'>
+['logzsol', 'dust2', 'logmass', 'logsfr_ratios1', 'logsfr_ratios2', 'logsfr_ratios3', 'logsfr_ratios4', 'logsfr_ratios5', 'logsfr_ratios6', 'logsfr_ratios7', 'dust_index', 'dust1_fraction', 'gas_logz', 'gas_logu', 'linespec_scaling']
+Output saved to /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/res/106805_NIRCam_DR5.pkl.
+trace shape (1, 1000, 15)
+samples shape (1000, 15)
+samples [[-7.41694513e-01  1.55312529e-03  8.23824420e+00 ... -6.96446958e-01
+  -1.83327255e+00  9.54892108e-01]
+ [-7.17392190e-01  4.63180359e-03  8.01945109e+00 ... -6.91554578e-01
+  -1.38933112e+00  9.81756370e-01]
+ [-4.09076952e-01  7.64530888e-02  7.87981088e+00 ... -6.27394160e-01
+  -1.52762864e+00  1.00441779e+00]
+ ...
+ [-6.24161986e-01  4.43414757e-02  8.22913472e+00 ... -6.25169933e-01
+  -1.58317599e+00  1.09290257e+00]
+ [-3.33494530e-01  3.23502905e-03  8.07777741e+00 ... -6.55263545e-01
+  -1.36237331e+00  7.74527499e-01]
+ [-9.29177948e-01  1.55286984e-02  8.18237612e+00 ... -6.95038494e-01
+  -1.75625607e+00  9.62118216e-01]]

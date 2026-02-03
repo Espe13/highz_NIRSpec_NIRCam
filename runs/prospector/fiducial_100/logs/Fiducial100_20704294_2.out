@@ -1,0 +1,91 @@
+ArrayTaskID: 2  -> NIRCam_DR5_ID: 1002360
+JobID: 20704297  Time: Sat Jan 17 15:44:31 GMT 2026  Host: cpu-q-399  PWD: /home/aas208/highz_NIRSpec_NIRCam/runs/prospector/fiducial_100
+Fitting galaxy with NIRCam_DR5_ID: 1002360
+REDSHIFT FIXED TO: 5.81369
+Photometry table: 1002360_phot
+     filter         wavelength               flux               uncertainty        mask        snr        
+--------------- ------------------ ----------------------- ---------------------- ----- ------------------
+     jwst_f070w  7013.456978393809                     nan                    nan False                nan
+jwst_moda_f090w  8993.862680175987    5.11342470022338e-14  6.576749983509927e-13  True   0.07775002414634
+jwst_modb_f090w  8959.433481043347    5.11342470022338e-14  6.576749983509927e-13  True   0.07775002414634
+jwst_moda_f115w  11484.29599330649  2.6568256426945464e-12  4.889519774927329e-13  True  5.433714894289458
+jwst_modb_f115w 11475.085199118193  2.6568256426945464e-12  4.889519774927329e-13  True  5.433714894289458
+     jwst_f140m 14039.225889451493                     nan                    nan False                nan
+jwst_moda_f150w 14940.270100400217  2.8288615559865983e-12  6.913280390997963e-13  True 4.0919236541745985
+jwst_modb_f150w 14942.416542028948  2.8288615559865983e-12  6.913280390997963e-13  True 4.0919236541745985
+     jwst_f162m 16256.177656881116                     nan                    nan False                nan
+jwst_moda_f182m 18426.181366612414   8.216514106237219e-13 1.2018655752784588e-12  True 0.6836466802315678
+jwst_modb_f182m   18425.8436971352   8.216514106237219e-13 1.2018655752784588e-12  True 0.6836466802315678
+jwst_moda_f200w  19780.82342089639   2.805486664848804e-12  5.525806237371285e-13  True  5.077063046248649
+jwst_modb_f200w 19812.647160824883   2.805486664848804e-12  5.525806237371285e-13  True  5.077063046248649
+jwst_moda_f210m  20938.74819066299 -1.3261220394786158e-12 -6.630610197393079e-14 False               20.0
+jwst_modb_f210m 20944.705530172603 -1.3261220394786158e-12 -6.630610197393079e-14 False               20.0
+     jwst_f250m  25019.82256060175                     nan                    nan False                nan
+jwst_moda_f277w 27485.554275211714  4.3153753680437676e-12   2.54350065615584e-13  True 16.966283683079045
+jwst_modb_f277w 27711.077441204387    3.97379960988818e-12  4.264404392190939e-13  True  9.318533714028339
+     jwst_f300m 29928.332780957713                     nan                    nan False                nan
+jwst_moda_f335m  33546.48397284905   4.903861650788739e-12 3.4767301941394875e-13  True 14.104809337966115
+jwst_modb_f335m 33621.446560215896   4.717954382200657e-12  6.259524587185337e-13  True  7.537240754448631
+jwst_moda_f356w 35512.321056832305   2.455990266189108e-12 2.1892038712977015e-13  True 11.218645729569548
+jwst_modb_f356w 35458.160344610646   5.244724874976957e-12 3.3603295982458814e-13  True 15.607769183459697
+     jwst_f360m  36195.21877174269                     nan                    nan False                nan
+jwst_moda_f410m  40689.49667792326  2.9593405565228544e-12 4.3879409776520526e-13  True  6.744257891331918
+jwst_modb_f410m  40883.80613160305   5.888677932762116e-12  8.457516920476674e-13  True  6.962655810365466
+     jwst_f430m  42801.76543936679                     nan                    nan False                nan
+jwst_moda_f444w 43587.727204398994  3.9198207194319615e-12 2.8157916861579653e-13  True 13.920847691614572
+jwst_modb_f444w 43977.079667545375  2.8462360225863245e-12  5.795444662498642e-13  True  4.911160727672622
+     jwst_f460m  46285.07217016761                     nan                    nan False                nan
+     jwst_f480m  48148.54796663909                     nan                    nan False                nan
+:::::::
+<class 'prospect.models.sedmodel.SpecModel'>
+
+Free Parameters: (name: prior) 
+-----------
+  logzsol: <class 'prospect.models.priors.ClippedNormal'>(mean=-1.0,sigma=0.3,mini=-2.0,maxi=0.19)
+  dust2: <class 'prospect.models.priors.ClippedNormal'>(mean=0.3,sigma=1,mini=0.0,maxi=4.0)
+  logmass: <class 'prospect.models.priors.TopHat'>(mini=7,maxi=12)
+  logsfr_ratios: <class 'prospect.models.priors.StudentT'>(mean=[0. 0. 0. 0. 0. 0. 0.],scale=[0.3 0.3 0.3 0.3 0.3 0.3 0.3],df=[2 2 2 2 2 2 2])
+  dust_index: <class 'prospect.models.priors.TopHat'>(mini=-1.0,maxi=0.4)
+  dust1_fraction: <class 'prospect.models.priors.ClippedNormal'>(mean=1.0,sigma=0.3,mini=0.0,maxi=2.0)
+  gas_logz: <class 'prospect.models.priors.TopHat'>(mini=-2.0,maxi=0.5)
+  gas_logu: <class 'prospect.models.priors.TopHat'>(mini=-4,maxi=-1)
+  linespec_scaling: <class 'prospect.models.priors.ClippedNormal'>(mean=1.0,sigma=0.3,mini=0.0,maxi=2.0)
+
+Fixed Parameters: (name: value [, depends_on]) 
+-----------
+  zred: [5.81369] 
+  mass: [1000000.] <function logmass_to_masses at 0x14d22ba0a050>
+  sfh: [3] 
+  imf_type: [1] 
+  dust_type: [4] 
+  agebins: [[ 0.  8.]
+ [ 8.  9.]
+ [ 9. 10.]] <function zred_to_agebins at 0x14d265c5f520>
+  dust1: [0.] <function to_dust1 at 0x14d22ba0a0e0>
+  add_igm_absorption: [ True] 
+  igm_factor: [1.] 
+  add_neb_emission: [ True] 
+  add_neb_continuum: [ True] 
+  nebemlineinspec: [ True] 
+running nautilus for 50 effective samples with 1000 live points...
+Running Nautilus with args: {'n_like_max': 3000000, 'n_eff': 50000}
+Starting the nautilus sampler...
+Please report issues at github.com/johannesulf/nautilus.
+Status    | Bounds | Ellipses | Networks | Calls    | f_live | N_eff | log Z    
+Finished  | 30     | 6        | 4        | 1892200  | N/A    | 50006 | +464.02  
+{'optimization': None, 'sampling': {'points': array([[-1.00834875,  0.70984644, 10.03155295, ..., -1.05114093,
+        -3.76986871,  1.24957257],
+       [-1.01816888,  0.74591241,  9.58127524, ..., -0.22351234,
+        -2.98449145,  1.02339865],
+       [-0.470381  ,  0.90024678, 10.91883027, ..., -1.40718501,
+        -1.60328847,  0.73015407],
+       ...,
+       [-1.1693941 ,  0.13954318,  7.89630787, ..., -0.61563356,
+        -3.07268884,  1.26955066],
+       [-1.30634612,  0.16030111,  7.99152234, ..., -0.62228983,
+        -2.97737615,  1.53928131],
+       [-1.3079756 ,  0.20070593,  7.93091213, ..., -0.66678656,
+        -2.99414787,  1.18777682]]), 'log_weight': array([-7.58107176e+05, -1.01739235e+06, -6.15976452e+07, ...,
+       -3.11161295e+01, -5.64294981e+01, -1.20037079e+01]), 'log_like': array([-7.57635552e+05, -1.01692073e+06, -6.15971735e+07, ...,
+        4.64263444e+02,  4.38950075e+02,  4.83375866e+02]), 'duration': 1516.0116102695465, 'log_z': 464.0223576691916}}
+writing to /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial100/h5/done/1002360_NIRCam_DR5.h5

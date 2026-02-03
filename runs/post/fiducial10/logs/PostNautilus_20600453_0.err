@@ -1,0 +1,13 @@
+Loading rhel7/default-peta4
+  Loading requirement: slurm turbovnc/2.0.1 vgl/3.1/64 singularity/current
+    rhel7/global intel/compilers/2017.4 intel/mkl/2017.4 intel/impi/2017.4/intel
+    intel/libs/idb/2017.4 intel/libs/tbb/2017.4 intel/libs/ipp/2017.4
+    intel/libs/daal/2017.4 intel/bundles/complib/2017.4 cmake/latest
+Traceback (most recent call last):
+  File "/home/aas208/highz_NIRSpec_NIRCam/code/cluster/post/post_fiducial.py", line 56, in <module>
+    process_objid(args.NIRCam_DR5_ID, args.path_output, args.path_data, args.path_prospector, args.path_model, args.model_type)
+  File "/home/aas208/highz_NIRSpec_NIRCam/code/cluster/post/post_fiducial.py", line 11, in process_objid
+    post  = PostProcess(
+  File "/home/aas208/highz_NIRSpec_NIRCam/code/cluster/post/utils/PostProcess.py", line 130, in __init__
+    raise FileNotFoundError(f"Could not find any file matching {file_pattern} in {self.path_h5}")
+FileNotFoundError: Could not find any file matching 135398_*.h5 in /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/h5/done

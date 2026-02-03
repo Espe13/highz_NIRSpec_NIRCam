@@ -1,0 +1,123 @@
+ArrayTaskID: 65  -> NIRCam_DR5_ID: 1005591
+JobID: 20704360  Time: Sat Jan 17 15:44:27 GMT 2026  Host: cpu-q-615  PWD: /home/aas208/highz_NIRSpec_NIRCam/runs/prospector/fiducial_100
+Fitting galaxy with NIRCam_DR5_ID: 1005591
+REDSHIFT FIXED TO: 10.603
+Photometry table: 1005591_phot
+     filter         wavelength              flux               uncertainty        mask        snr        
+--------------- ------------------ ---------------------- ---------------------- ----- ------------------
+     jwst_f070w  7013.456978393809                    nan                    nan False                nan
+jwst_moda_f090w  8993.862680175987 -9.284337080783233e-14 -4.642168540391616e-15 False               20.0
+jwst_modb_f090w  8959.433481043347 -9.284337080783233e-14 -4.642168540391616e-15 False               20.0
+jwst_moda_f115w  11484.29599330649 1.5144029135099455e-12  5.890283821525414e-13  True 2.5710185780449515
+jwst_modb_f115w 11475.085199118193 1.5144029135099455e-12  5.890283821525414e-13  True 2.5710185780449515
+     jwst_f140m 14039.225889451493                    nan                    nan False                nan
+jwst_moda_f150w 14940.270100400217  3.587870536009714e-11 1.7939352680048571e-12  True               20.0
+jwst_modb_f150w 14942.416542028948  3.587870536009714e-11 1.7939352680048571e-12  True               20.0
+     jwst_f162m 16256.177656881116                    nan                    nan False                nan
+jwst_moda_f182m 18426.181366612414  4.252276450926778e-11  2.126138225463389e-12  True               20.0
+jwst_modb_f182m   18425.8436971352  4.252276450926778e-11  2.126138225463389e-12  True               20.0
+jwst_moda_f200w  19780.82342089639 4.3649634777946526e-11 2.1824817388973266e-12  True 19.999999999999996
+jwst_modb_f200w 19812.647160824883 4.3649634777946526e-11 2.1824817388973266e-12  True 19.999999999999996
+jwst_moda_f210m  20938.74819066299  4.030543757386427e-11 2.0152718786932136e-12  True               20.0
+jwst_modb_f210m 20944.705530172603  4.030543757386427e-11 2.0152718786932136e-12  True               20.0
+     jwst_f250m  25019.82256060175                    nan                    nan False                nan
+jwst_modb_f277w 27711.077441204387  3.635381167924303e-11 1.8176905839621516e-12  True               20.0
+     jwst_f300m 29928.332780957713                    nan                    nan False                nan
+jwst_modb_f335m 33621.446560215896    3.6332150449568e-11 1.8166075224784001e-12  True               20.0
+jwst_moda_f356w 35512.321056832305   3.47628411748107e-11  1.738142058740535e-12  True               20.0
+jwst_modb_f356w 35458.160344610646 3.5754399379849976e-11  1.787719968992499e-12  True 19.999999999999996
+     jwst_f360m  36195.21877174269                    nan                    nan False                nan
+jwst_modb_f410m  40883.80613160305   3.65647385661775e-11  1.828236928308875e-12  True               20.0
+     jwst_f430m  42801.76543936679                    nan                    nan False                nan
+jwst_moda_f444w 43587.727204398994 4.0198201964826345e-11 2.0099100982413174e-12  True               20.0
+jwst_modb_f444w 43977.079667545375  3.872860754629289e-11 1.9364303773146447e-12  True               20.0
+     jwst_f460m  46285.07217016761                    nan                    nan False                nan
+     jwst_f480m  48148.54796663909                    nan                    nan False                nan
+Emission Line Table: 1005591_lines
+    line_name      wavelength          flux               uncertainty        mask line_ind        snr        
+------------------ ---------- ---------------------- ---------------------- ----- -------- ------------------
+         C IV 1548    1548.19                    nan                    nan False       11                nan
+      [C III] 1907    1906.68 1.3285268167265417e-18 1.0660093753280168e-19  True       19  12.46261850481143
+         Blnd 2424  2424.7739                    nan                    nan False       27                nan
+   Mg II] 2795.53A  2796.3985   4.38362961688343e-19 4.7381244941865767e-20  True       31  9.251824476671956
+       [Ne V] 3426  3427.0663                    nan                    nan False       36                nan
+       [O II] 3726   3727.118  1.085778367439516e-18  5.428891837197581e-20  True       38 19.999999999999996
+     [Ne III] 3869  3869.9172  1.089871151701615e-18  5.449355758508075e-20  True       43               20.0
+ Ba-delta 4101.76A  4102.9514  5.708151222279492e-19 4.3423099532373006e-20  True       50 13.145425554027812
+     Ba-gamma 4341  4341.7476 1.0674978444585315e-18  5.520234378978773e-20  True       51 19.337907979479947
+      [O III] 4363  4364.2938  2.182912992923918e-19  5.070071417878725e-20  True       52  4.305487660836995
+    He II 4685.64A  4687.0237                    nan                    nan False       55                nan
+      Ba-beta 4861  4862.7629                    nan                    nan False       59                nan
+      [O III] 4959  4960.3702                    nan                    nan False       61                nan
+      [O III] 5007  5008.3137                    nan                    nan False       62                nan
+     He I 5875.64A  5877.3583                    nan                    nan False       69                nan
+        [O I] 6300  6302.1385                    nan                    nan False       70                nan
+        [O I] 6363  6365.6364                    nan                    nan False       72                nan
+     Ba-alpha 6563  6564.7229                    nan                    nan False       74                nan
+       [S II] 6716  6718.3965                    nan                    nan False       77                nan
+     He I 7065.22A  7067.2755                    nan                    nan False       79                nan
+       [O II] 7323  7325.1288                    nan                    nan False       84                nan
+       [O II] 7332  7334.1314                    nan                    nan False       85                nan
+Pa-delta 1.00494um  10052.207                    nan                    nan False       97                nan
+Pa-gamma 1.09381um  10941.161                    nan                    nan False      102                nan
+   Fe II 1.25668um  12570.427                    nan                    nan False      103                nan
+ Pa-beta 1.28181um  12821.699                    nan                    nan False      104                nan
+ Pa-alpha 1.8751um  18756.402                    nan                    nan False      107                nan
+Br-delta 1.94456um  19451.001                    nan                    nan False      108                nan
+Br-gamma 2.16553um  21661.336                    nan                    nan False      111                nan
+ Br-beta 2.62515um  26258.856                    nan                    nan False      112                nan
+Br-alpha 4.05116um  40522.956                    nan                    nan False      119                nan
+     [Ne III] 3968  3968.6543                    nan                    nan False       46                nan
+      [S III] 9069  9071.2464                    nan                    nan False       91                nan
+      [S III] 9532  9533.3784                    nan                    nan False       94                nan
+:::::::
+<class 'prospect.models.sedmodel.SpecModel'>
+
+Free Parameters: (name: prior) 
+-----------
+  logzsol: <class 'prospect.models.priors.ClippedNormal'>(mean=-1.0,sigma=0.3,mini=-2.0,maxi=0.19)
+  dust2: <class 'prospect.models.priors.ClippedNormal'>(mean=0.3,sigma=1,mini=0.0,maxi=4.0)
+  logmass: <class 'prospect.models.priors.TopHat'>(mini=7,maxi=12)
+  logsfr_ratios: <class 'prospect.models.priors.StudentT'>(mean=[0. 0. 0. 0. 0. 0. 0.],scale=[0.3 0.3 0.3 0.3 0.3 0.3 0.3],df=[2 2 2 2 2 2 2])
+  dust_index: <class 'prospect.models.priors.TopHat'>(mini=-1.0,maxi=0.4)
+  dust1_fraction: <class 'prospect.models.priors.ClippedNormal'>(mean=1.0,sigma=0.3,mini=0.0,maxi=2.0)
+  gas_logz: <class 'prospect.models.priors.TopHat'>(mini=-2.0,maxi=0.5)
+  gas_logu: <class 'prospect.models.priors.TopHat'>(mini=-4,maxi=-1)
+  linespec_scaling: <class 'prospect.models.priors.ClippedNormal'>(mean=1.0,sigma=0.3,mini=0.0,maxi=2.0)
+
+Fixed Parameters: (name: value [, depends_on]) 
+-----------
+  zred: [10.603] 
+  mass: [1000000.] <function logmass_to_masses at 0x14557f352050>
+  sfh: [3] 
+  imf_type: [1] 
+  dust_type: [4] 
+  agebins: [[ 0.  8.]
+ [ 8.  9.]
+ [ 9. 10.]] <function zred_to_agebins at 0x1455b95b3520>
+  dust1: [0.] <function to_dust1 at 0x14557f3520e0>
+  add_igm_absorption: [ True] 
+  igm_factor: [1.] 
+  add_neb_emission: [ True] 
+  add_neb_continuum: [ True] 
+  nebemlineinspec: [ True] 
+running nautilus for 50 effective samples with 1000 live points...
+Running Nautilus with args: {'n_like_max': 3000000, 'n_eff': 50000}
+Starting the nautilus sampler...
+Please report issues at github.com/johannesulf/nautilus.
+Status    | Bounds | Ellipses | Networks | Calls    | f_live | N_eff | log Z    
+Stopped   | 1      | 0        | 0        | 3000000  | nan    | nan   | -inf     
+{'optimization': None, 'sampling': {'points': array([[-0.87699553,  0.69046656,  8.01513336, ..., -1.92164321,
+        -3.09244938,  1.43786705],
+       [-1.06637025,  1.12928566,  8.94188489, ..., -0.11459882,
+        -1.93152869,  1.19350388],
+       [-0.57153818,  1.51079135, 10.23337227, ..., -0.76334727,
+        -2.31019308,  1.40692227],
+       ...,
+       [-1.18505172,  0.84981737, 10.99848288, ..., -0.51537456,
+        -3.56055937,  0.69329882],
+       [-0.97470279,  0.75479842,  8.10506168, ...,  0.16397052,
+        -2.71623346,  1.29115536],
+       [-0.5380072 ,  1.33853752, 10.27194646, ..., -0.6595704 ,
+        -1.18148173,  0.95836897]]), 'log_weight': array([nan, nan, nan, ..., nan, nan, nan]), 'log_like': array([-inf, -inf, -inf, ..., -inf, -inf, -inf]), 'duration': 2102.8620903491974, 'log_z': -inf}}
+writing to /rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial100/h5/done/1005591_NIRCam_DR5.h5

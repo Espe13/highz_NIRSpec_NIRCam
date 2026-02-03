@@ -1,0 +1,19 @@
+Loading rhel7/default-peta4
+  Loading requirement: slurm turbovnc/2.0.1 vgl/3.1/64 singularity/current
+    rhel7/global intel/compilers/2017.4 intel/mkl/2017.4 intel/impi/2017.4/intel
+    intel/libs/idb/2017.4 intel/libs/tbb/2017.4 intel/libs/ipp/2017.4
+    intel/libs/daal/2017.4 intel/bundles/complib/2017.4 cmake/latest
+/home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/utils/load_data.py:75: UserWarning: Warning: converting a masked element to nan.
+  phot[key] = np.array(values)
+/home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/utils/load_data.py:286: UserWarning: Warning: converting a masked element to nan.
+  flux     = np.array(flux_list, dtype=float)
+/home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/utils/load_data.py:287: UserWarning: Warning: converting a masked element to nan.
+  flux_err = np.array(err_list, dtype=float)
+/home/aas208/.conda/envs/prospector/lib/python3.10/site-packages/nautilus/sampler.py:1154: RuntimeWarning: invalid value encountered in scalar subtract
+  return np.exp(logsumexp(log_w_live) - logsumexp(log_w))
+/home/aas208/.conda/envs/prospector/lib/python3.10/site-packages/nautilus/sampler.py:656: RuntimeWarning: invalid value encountered in subtract
+  sum_w = np.exp(self.shell_log_l + self.shell_log_v -
+/home/aas208/.conda/envs/prospector/lib/python3.10/site-packages/nautilus/sampler.py:636: RuntimeWarning: invalid value encountered in subtract
+  log_w = log_w - logsumexp(log_w)
+/home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/models/sed_models.py:27: RuntimeWarning: invalid value encountered in log10
+  agelims = np.append(np.array([0.0, 6.7, 7.0]), np.linspace(7.0, np.log10(tbinmax), int(nbins_sfh-1))[1:])

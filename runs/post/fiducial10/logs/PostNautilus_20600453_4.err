@@ -1,0 +1,22 @@
+Loading rhel7/default-peta4
+  Loading requirement: slurm turbovnc/2.0.1 vgl/3.1/64 singularity/current
+    rhel7/global intel/compilers/2017.4 intel/mkl/2017.4 intel/impi/2017.4/intel
+    intel/libs/idb/2017.4 intel/libs/tbb/2017.4 intel/libs/ipp/2017.4
+    intel/libs/daal/2017.4 intel/bundles/complib/2017.4 cmake/latest
+Traceback (most recent call last):
+  File "/home/aas208/highz_NIRSpec_NIRCam/code/cluster/post/utils/PostProcess.py", line 292, in output
+    with open(self.file_path, 'rb') as file:
+FileNotFoundError: [Errno 2] No such file or directory: '/rds/user/aas208/rds-dirac-dp379-tDirFGnfw5k/aas208/highz_NIRSpec_NIRCam/fiducial10/res/48636_NIRCam_DR5.pkl'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/aas208/highz_NIRSpec_NIRCam/code/cluster/post/post_fiducial.py", line 56, in <module>
+    process_objid(args.NIRCam_DR5_ID, args.path_output, args.path_data, args.path_prospector, args.path_model, args.model_type)
+  File "/home/aas208/highz_NIRSpec_NIRCam/code/cluster/post/post_fiducial.py", line 40, in process_objid
+    post.output()
+  File "/home/aas208/highz_NIRSpec_NIRCam/code/cluster/post/utils/PostProcess.py", line 319, in output
+    self.output_gal = build_output(**self.output_params)
+  File "/home/aas208/highz_NIRSpec_NIRCam/code/cluster/post/utils/output.py", line 95, in build_output
+    'wavelength': lines.wavelength,
+AttributeError: 'NoneType' object has no attribute 'wavelength'

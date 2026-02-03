@@ -1,0 +1,14 @@
+Loading rhel7/default-peta4
+  Loading requirement: slurm turbovnc/2.0.1 vgl/3.1/64 singularity/current
+    rhel7/global intel/compilers/2017.4 intel/mkl/2017.4 intel/impi/2017.4/intel
+    intel/libs/idb/2017.4 intel/libs/tbb/2017.4 intel/libs/ipp/2017.4
+    intel/libs/daal/2017.4 intel/bundles/complib/2017.4 cmake/latest
+/home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/utils/load_data.py:75: UserWarning: Warning: converting a masked element to nan.
+  phot[key] = np.array(values)
+/home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/utils/load_data.py:286: UserWarning: Warning: converting a masked element to nan.
+  flux     = np.array(flux_list, dtype=float)
+/home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/utils/load_data.py:287: UserWarning: Warning: converting a masked element to nan.
+  flux_err = np.array(err_list, dtype=float)
+/home/aas208/highz_NIRSpec_NIRCam/code/cluster/prospector/fiducial_model_naut.py:82: RuntimeWarning: divide by zero encountered in divide
+  (unc_meas_el / flux_el) > err_floor_el,   # per-filter boolean condition
+slurmstepd: error: *** JOB 20603281 ON cpu-q-52 CANCELLED AT 2026-01-17T00:00:03 DUE TO TIME LIMIT ***
